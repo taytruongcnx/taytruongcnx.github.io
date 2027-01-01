@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ForgeCraft Studio — Local-First Developer, Workshop &amp; E-Commerce Tools</title>
+  <meta name="description" content="ForgeCraft Studio builds fast, 100% local-first browser apps, Cloudflare Edge micro-APIs, and one-time-license software for developers, makers, and e-commerce sellers." />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#070b14" />
+  <link rel="canonical" href="https://taytruongcnx.github.io/" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="stylesheet" href="./styles.css" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://taytruongcnx.github.io/" />
+  <meta property="og:title" content="ForgeCraft Studio — Local-First Developer, Workshop &amp; E-Commerce Tools" />
+  <meta property="og:description" content="Explore SpecForge Studio, KerfCraft Studio, FoldManual Studio, ForgeKit Edge API, and ZeroBurn SaaS Kit. Zero subscriptions, instant browser execution." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ForgeCraft Studio — Local-First Micro-Tools Ecosystem" />
+  <meta name="twitter:description" content="Local-first browser tools &amp; Cloudflare Edge API for engineers, woodworkers, laser cutters, and e-commerce brands." />
+
+  <!-- JSON-LD Structured Data: Organization + ItemList -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://taytruongcnx.github.io/#organization",
+        "name": "ForgeCraft Studio",
+        "url": "https://taytruongcnx.github.io/",
+        "logo": "https://taytruongcnx.github.io/favicon.svg",
+        "description": "Independent studio building zero-subscription, local-first browser applications, Cloudflare Workers Edge APIs, and production SaaS boilerplates.",
+        "sameAs": [
+          "https://github.com/taytruongcnx",
+          "https://taytruong.gumroad.com/"
+        ]
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://taytruongcnx.github.io/#ecosystem",
+        "name": "ForgeCraft Studio Product Ecosystem",
+        "itemListOrder": "https://schema.org/ItemListOrderAscending",
+        "numberOfItems": 5,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "SpecForge Studio Pro",
+              "applicationCategory": "DeveloperApplication",
+              "operatingSystem": "Web Browser",
+              "url": "https://taytruongcnx.github.io/specforge-studio/",
+              "description": "Local-first schema, API contract, TypeScript, Zod, Pydantic, SQL, mock server, and OpenAPI breaking-change diff workbench.",
+              "offers": {
+                "@type": "Offer",
+                "price": "29",
+                "priceCurrency": "USD",
+                "url": "https://taytruong.gumroad.com/l/specforge-studio-pro"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "KerfCraft Studio Pro",
+              "applicationCategory": "DesignApplication",
+              "operatingSystem": "Web Browser",
+              "url": "https://taytruongcnx.github.io/kerfcraft-studio/",
+              "description": "Offline-first 2D kerf-aware cut-list optimizer and sheet nesting engine for woodworking, laser cutting, and CNC with SVG and DXF exports.",
+              "offers": {
+                "@type": "Offer",
+                "price": "19",
+                "priceCurrency": "USD",
+                "url": "https://taytruong.gumroad.com/l/kerfcraft-studio-pro"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "FoldManual Studio Pro",
+              "applicationCategory": "BusinessApplication",
+              "operatingSystem": "Web Browser",
+              "url": "https://taytruongcnx.github.io/foldmanual-studio/",
+              "description": "Print-ready tri-fold packaging insert, EU GPSR compliance, and Amazon FBA user manual designer with vector QR codes.",
+              "offers": {
+                "@type": "Offer",
+                "price": "24",
+                "priceCurrency": "USD",
+                "url": "https://taytruong.gumroad.com/l/foldmanual-studio-pro"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "@type": "WebAPI",
+              "name": "ForgeKit Edge API",
+              "url": "https://kit.forgecraft-api.workers.dev/",
+              "documentation": "https://kit.forgecraft-api.workers.dev/openapi.json",
+              "description": "Cloudflare Workers Edge Micro-API for CI/CD OpenAPI breaking-change diffing, JSON schema/TypeScript/Zod inference, 2D kerf-aware nesting, and dynamic SVG status badges.",
+              "offers": {
+                "@type": "Offer",
+                "price": "0",
+                "priceCurrency": "USD",
+                "description": "Free tier with Pro limits unlocked via ForgeCraft License Key"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "ZeroBurn SaaS Kit",
+              "url": "https://taytruong.gumroad.com/",
+              "description": "Zero-burn micro-SaaS boilerplate combining local-first static web apps, Cloudflare Workers Edge APIs, programmatic SEO pages, and Gumroad licensing.",
+              "offers": {
+                "@type": "Offer",
+                "price": "29",
+                "priceCurrency": "USD",
+                "url": "https://taytruong.gumroad.com/"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <img src="./favicon.svg" alt="ForgeCraft Studio logo" width="32" height="32" />
+        <span>ForgeCraft Studio</span>
+        <span class="brand-tag">Local-First</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#ecosystem">Products</a>
+        <a href="#free-tools">Free SEO Tools</a>
+        <a href="#edge-api">Edge API</a>
+        <a href="#stack-gear">Stack &amp; Gear</a>
+        <a href="https://github.com/taytruongcnx" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+
+      <a class="nav-cta" href="https://taytruong.gumroad.com/" target="_blank" rel="noopener noreferrer">
+        Gumroad Store &rarr;
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-badge-row">
+          <a href="https://kit.forgecraft-api.workers.dev/" target="_blank" rel="noopener noreferrer" aria-label="ForgeKit Edge API live status">
+            <img src="https://kit.forgecraft-api.workers.dev/v1/badge.svg?label=ForgeKit+API&amp;value=LIVE&amp;color=%2310b981" alt="ForgeKit API: LIVE" height="22" />
+          </a>
+          <img src="https://kit.forgecraft-api.workers.dev/v1/badge.svg?label=Architecture&amp;value=100%25+Local-First&amp;color=%2306b6d4" alt="Architecture: 100% Local-First" height="22" />
+          <img src="https://kit.forgecraft-api.workers.dev/v1/badge.svg?label=Subscriptions&amp;value=%240%2Fmo&amp;color=%236366f1" alt="Subscriptions: $0/mo" height="22" />
+        </div>
+
+        <h1>
+          Precision tools that run <span class="gradient-text">locally in your browser</span> &amp; at the edge.
+        </h1>
+
+        <p class="hero-sub">
+          ForgeCraft Studio ships fast, privacy-first software for developers, makers, and e-commerce brands.
+          Zero accounts required, zero recurring bloat — try free browser tools instantly or unlock Pro with a one-time license.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#ecosystem">Explore All 5 Products</a>
+          <a class="btn btn-secondary" href="#free-tools">Browse 10 Free Browser Tools</a>
+          <a class="btn btn-ghost" href="https://github.com/taytruongcnx" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+        </div>
+
+        <div class="hero-metrics" aria-label="Ecosystem summary">
+          <div class="metric-card">
+            <span class="metric-value">5</span>
+            <span class="metric-label">Studio Products &amp; APIs</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-value">10+</span>
+            <span class="metric-label">Free Instant SEO Tools</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-value">0 ms</span>
+            <span class="metric-label">Data Sent to Cloud (Local)</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-value">1-Time</span>
+            <span class="metric-label">Lifetime Pro Licenses</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ecosystem Products -->
+    <section id="ecosystem" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Ecosystem</span>
+            <h2 class="section-title">Five focused tools. One zero-burn architecture.</h2>
+            <p class="section-desc">
+              Every app is built with zero external runtime dependencies, offline capability, and instant export workflows.
+            </p>
+          </div>
+          <a class="btn btn-ghost btn-sm" href="https://taytruong.gumroad.com/" target="_blank" rel="noopener noreferrer">
+            All Pro Licenses on Gumroad &rarr;
+          </a>
+        </div>
+
+        <div class="product-grid">
+          <!-- 1. SpecForge Studio Pro -->
+          <article class="product-card" id="specforge">
+            <div class="card-accent accent-indigo"></div>
+            <div class="card-top">
+              <div class="card-title-group">
+                <span class="card-icon icon-indigo">{ }</span>
+                <div>
+                  <h3 class="card-title">SpecForge Studio Pro</h3>
+                  <span class="card-category">Developer Schema &amp; API Workbench</span>
+                </div>
+              </div>
+              <img class="badge-img" src="https://kit.forgecraft-api.workers.dev/v1/badge.svg?label=SpecForge+Pro&amp;value=%2429+One-Time&amp;color=%236366f1" alt="SpecForge Pro: $29 One-Time" height="22" />
+            </div>
+
+            <p class="card-desc">
+              Convert JSON, SQL DDL, OpenAPI specs, and cURL commands into production TypeScript, Zod, Pydantic v2 models,
+              mock servers, and breaking-change diff reports — 100% client-side with zero payload leakage.
+            </p>
+
+            <ul class="feature-list">
+              <li>JSON &rarr; TS / Zod / Pydantic</li>
+              <li>OpenAPI Breaking Diff</li>
+              <li>cURL &rarr; Mock Server</li>
+              <li>SQL DDL &rarr; Types</li>
+            </ul>
+
+            <div class="tool-pills-wrap">
+              <span class="tool-pills-label">5 Free Browser Tools</span>
+              <div class="tool-pills">
+                <a class="tool-pill" href="https://taytruongcnx.github.io/specforge-studio/json-to-zod.html">JSON &rarr; Zod</a>
+                <a class="tool-pill" href="https://taytruongcnx.github.io/specforge-studio/json-to-pydantic.html">JSON &rarr; Pydantic</a>
+                <a class="tool-pill" href="https://taytruongcnx.github.io/specforge-studio/sql-to-typescript.html">SQL &rarr; TypeScript</a>
+                <a class="tool-pill" href="https://taytruongcnx.github.io/specforge-studio/openapi-breaking-change-diff.html">OpenAPI Diff</a>
+                <a class="tool-pill" href="https://taytruongcnx.github.io/specforge-studio/curl-to-mock-server.html">cURL &rarr; Mock Server</a>
+              </div>
+            </div>
+
+            <div class="card-actions">
+              <a class="btn btn-primary btn-sm" href="https://taytruongcnx.github.io/specforge-studio/">Launch Live App</a>
+              <a class="btn btn-secondary btn-sm" href="https://taytruong.gumroad.com/l/specforge-studio-pro" target="_blank" rel="noopener noreferrer">Get Pro ($29)</a>
+              <a class="btn btn-ghost btn-sm" href="https://github.com/taytruongcnx/specforge-studio" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </article>
+
+          <!-- 2. KerfCraft Studio Pro -->
+          <article class="product-card" id="kerfcraft">
+            <div class="card-accent accent-amber"></div>
+            <div class="card-top">
+              <div class="card-title-group">
+                <span class="card-icon icon-amber">2D</span>
+                <div>
+                  <h3 class="card-title">KerfCraft Studio Pro</h3>
+                  <span class="card-category">Woodworking, Laser &amp; CNC Cut-List Optimizer</span>
+                </div>
+              </div>
+              <img class="badge-img" src="https://kit.forgecraft-api.workers.dev/v1/badge.svg?label=KerfCraft+Pro&amp;value=%2419+One-Time&amp;color=%23f59e0b" alt="KerfCraft Pro: $19 One-Time" height="22" />
+            </div>
+
+            <p class="card-desc">
+              Pack rectangular parts onto plywood, acrylic, or sheet metal with blade/laser kerf compensation, grain direction
+              constraints, remnant tracking, instant job quotes, and LightBurn-ready SVG &amp; CNC DXF exports.
+            </p>
+
+            <ul class="feature-list">
+              <li>Kerf-Aware 2D Nesting</li>
+              <li>Grain-Lock Rules</li>
+              <li>SVG &amp; DXF Export</li>
+              <li>Job Cost &amp; Quote Engine</li>
+            </ul>
+
+            <div class="tool-pills-wrap">
+              <span class="tool-pills-label">5 Free Browser Tools</span>
+              <div class="tool-pills">
+                <a class="tool-pill" href="https://taytruongcnx.github.io/kerfcraft-studio/plywood-cut-list-optimizer.html">Plywood Optimizer</a>
+                <a class="tool-pill" href="https://taytruongcnx.github.io/kerfcraft-studio/laser-cutter-svg-nesting.html">Laser SVG Nesting</a>
+                <a class="tool-pill" href="https://taytruongcnx.github.io/kerfcraft-studio/cabinet-drawer-box-cut-list.html">Drawer Box Cut List</a>
+                <a class="tool-pill" href="https://taytruongcnx.github.io/kerfcraft-studio/cnc-sheet-nesting-dxf-export.html">CNC DXF Nesting</a>
+                <a class="tool-pill" href="https://taytruongcnx.github.io/kerfcraft-studio/woodworking-job-quote-calculator.html">Job Quote Calc</a>
+              </div>
+            </div>
+
+            <div class="card-actions">
+              <a class="btn btn-primary btn-sm" href="https://taytruongcnx.github.io/kerfcraft-studio/">Launch Live App</a>
+              <a class="btn btn-secondary btn-sm" href="https://taytruong.gumroad.com/l/kerfcraft-studio-pro" target="_blank" rel="noopener noreferrer">Get Pro ($19)</a>
+              <a class="btn btn-ghost btn-sm" href="https://github.com/taytruongcnx/kerfcraft-studio" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </article>
+
+          <!-- 3. FoldManual Studio Pro -->
+          <article class="product-card" id="foldmanual">
+            <div class="card-accent accent-emerald"></div>
+            <div class="card-top">
+              <div class="card-title-group">
+                <span class="card-icon icon-emerald">QR</span>
+                <div>
+                  <h3 class="card-title">FoldManual Studio Pro</h3>
+                  <span class="card-category">E-Commerce Packaging &amp; Compliance Designer</span>
+                </div>
+              </div>
+              <img class="badge-img" src="https://kit.forgecraft-api.workers.dev/v1/badge.svg?label=FoldManual+Pro&amp;value=%2424+One-Time&amp;color=%2310b981" alt="FoldManual Pro: $24 One-Time" height="22" />
+            </div>
+
+            <p class="card-desc">
+              Design print-ready tri-fold product manuals, Amazon FBA packaging inserts, and EU GPSR safety leaflets right in
+              your browser with crisp vector QR codes, bleed/fold guides, and instant press-ready exports.
+            </p>
+
+            <ul class="feature-list">
+              <li>Tri-Fold &amp; Bleed Guides</li>
+              <li>EU GPSR &amp; Amazon FBA Templates</li>
+              <li>Vector QR Generator</li>
+              <li>Print-Ready SVG / PDF</li>
+            </ul>
+
+            <div class="card-actions">
+              <a class="btn btn-primary btn-sm" href="https://taytruongcnx.github.io/foldmanual-studio/">Launch Live App</a>
+              <a class="btn btn-secondary btn-sm" href="https://taytruong.gumroad.com/l/foldmanual-studio-pro" target="_blank" rel="noopener noreferrer">Get Pro ($24)</a>
+              <a class="btn btn-ghost btn-sm" href="https://github.com/taytruongcnx/foldmanual-studio" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </article>
+
+          <!-- 4. ForgeKit Edge API -->
+          <article class="product-card" id="edge-api">
+            <div class="card-accent accent-cyan"></div>
+            <div class="card-top">
+              <div class="card-title-group">
+                <span class="card-icon icon-cyan">API</span>
+                <div>
+                  <h3 class="card-title">ForgeKit Edge API</h3>
+                  <span class="card-category">Cloudflare Workers Micro-API &amp; Badge Service</span>
+                </div>
+              </div>
+              <img class="badge-img" src="https://kit.forgecraft-api.workers.dev/v1/badge.svg?label=Edge+API&amp;value=Free+%2F+Pro+Key&amp;color=%2306b6d4" alt="Edge API: Free / Pro Key" height="22" />
+            </div>
+
+            <p class="card-desc">
+              Sub-50ms serverless endpoints on Cloudflare Workers for CI/CD OpenAPI breaking-change diffs, JSON schema/TS/Zod
+              inference, 2D kerf-aware nesting, and dynamic SVG status badges. Free tier ready — unlock higher limits with any Pro License Key.
+            </p>
+
+            <pre class="code-snippet">curl -s https://kit.forgecraft-api.workers.dev/v1/health</pre>
+
+            <div class="card-actions">
+              <a class="btn btn-primary btn-sm" href="https://kit.forgecraft-api.workers.dev/" target="_blank" rel="noopener noreferrer">Live API Root</a>
+              <a class="btn btn-secondary btn-sm" href="https://kit.forgecraft-api.workers.dev/openapi.json" target="_blank" rel="noopener noreferrer">OpenAPI 3.1 Spec</a>
+            </div>
+          </article>
+
+          <!-- 5. ZeroBurn SaaS Kit -->
+          <article class="product-card product-card--wide" id="zeroburn">
+            <div class="card-accent accent-pink"></div>
+            <div class="card-top">
+              <div class="card-title-group">
+                <span class="card-icon icon-pink">$0</span>
+                <div>
+                  <h3 class="card-title">ZeroBurn SaaS Kit</h3>
+                  <span class="card-category">Production Local-First Micro-SaaS Boilerplate</span>
+                </div>
+              </div>
+              <img class="badge-img" src="https://kit.forgecraft-api.workers.dev/v1/badge.svg?label=ZeroBurn+Kit&amp;value=%2429+Boilerplate&amp;color=%23ec4899" alt="ZeroBurn Kit: $29 Boilerplate" height="22" />
+            </div>
+
+            <div class="wide-layout">
+              <div>
+                <p class="card-desc">
+                  Ship your own $0/month micro-SaaS without paying for databases, auth servers, or container fleets.
+                  Built from the exact ForgeCraft Studio stack: static local-first UI, Cloudflare Workers license verification,
+                  programmatic SEO landing pages, and Gumroad checkout wiring.
+                </p>
+                <div class="card-actions" style="margin-top: 16px;">
+                  <a id="zeroburn-gumroad" class="btn btn-primary btn-sm" href="https://taytruong.gumroad.com/" target="_blank" rel="noopener noreferrer">
+                    Get ZeroBurn Kit ($29) on Gumroad &rarr;
+                  </a>
+                  <a class="btn btn-ghost btn-sm" href="#stack-gear">See the $0/mo Stack</a>
+                </div>
+              </div>
+
+              <div class="wide-meta-box">
+                <h4>Included in the Boilerplate</h4>
+                <ul>
+                  <li>Zero-dependency local-first web app template</li>
+                  <li>Cloudflare Workers Edge API + Gumroad license verifier</li>
+                  <li>Programmatic SEO tool page &amp; JSON-LD generator</li>
+                  <li>GitHub Pages deployment &amp; sitemap automation</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Free SEO Tools Directory -->
+    <section id="free-tools" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Instant Browser Utilities</span>
+            <h2 class="section-title">10 Free Tools — No Sign-Up Required</h2>
+            <p class="section-desc">
+              Direct links to our most-used standalone utilities across developer workflows and workshop fabrication.
+            </p>
+          </div>
+        </div>
+
+        <div class="tools-directory">
+          <div class="directory-box">
+            <h3>
+              <span>SpecForge Developer Tools</span>
+              <img src="https://kit.forgecraft-api.workers.dev/v1/badge.svg?label=Tools&amp;value=5+Live&amp;color=%236366f1" alt="5 Live SpecForge Tools" height="20" />
+            </h3>
+            <ul class="directory-list">
+              <li><a href="https://taytruongcnx.github.io/specforge-studio/json-to-zod.html"><span>JSON to Zod Schema Generator</span><span class="arrow">&rarr;</span></a></li>
+              <li><a href="https://taytruongcnx.github.io/specforge-studio/json-to-pydantic.html"><span>JSON to Python Pydantic v2 Converter</span><span class="arrow">&rarr;</span></a></li>
+              <li><a href="https://taytruongcnx.github.io/specforge-studio/sql-to-typescript.html"><span>SQL DDL to TypeScript Interfaces</span><span class="arrow">&rarr;</span></a></li>
+              <li><a href="https://taytruongcnx.github.io/specforge-studio/openapi-breaking-change-diff.html"><span>OpenAPI Breaking-Change Diff Checker</span><span class="arrow">&rarr;</span></a></li>
+              <li><a href="https://taytruongcnx.github.io/specforge-studio/curl-to-mock-server.html"><span>cURL to Local Mock Server Generator</span><span class="arrow">&rarr;</span></a></li>
+            </ul>
+          </div>
+
+          <div class="directory-box">
+            <h3>
+              <span>KerfCraft Workshop &amp; Fabrication Tools</span>
+              <img src="https://kit.forgecraft-api.workers.dev/v1/badge.svg?label=Tools&amp;value=5+Live&amp;color=%23f59e0b" alt="5 Live KerfCraft Tools" height="20" />
+            </h3>
+            <ul class="directory-list">
+              <li><a href="https://taytruongcnx.github.io/kerfcraft-studio/plywood-cut-list-optimizer.html"><span>Plywood Sheet Cut-List Optimizer</span><span class="arrow">&rarr;</span></a></li>
+              <li><a href="https://taytruongcnx.github.io/kerfcraft-studio/laser-cutter-svg-nesting.html"><span>Laser Cutter SVG Sheet Nesting</span><span class="arrow">&rarr;</span></a></li>
+              <li><a href="https://taytruongcnx.github.io/kerfcraft-studio/cabinet-drawer-box-cut-list.html"><span>Cabinet Drawer Box Cut-List Calculator</span><span class="arrow">&rarr;</span></a></li>
+              <li><a href="https://taytruongcnx.github.io/kerfcraft-studio/cnc-sheet-nesting-dxf-export.html"><span>CNC Sheet Nesting with DXF Export</span><span class="arrow">&rarr;</span></a></li>
+              <li><a href="https://taytruongcnx.github.io/kerfcraft-studio/woodworking-job-quote-calculator.html"><span>Woodworking &amp; Laser Job Quote Calculator</span><span class="arrow">&rarr;</span></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- $0/mo Local-First Stack & Workshop Gear -->
+    <section id="stack-gear" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Recommended Tools</span>
+            <h2 class="section-title">$0/mo Local-First Stack &amp; Workshop Gear</h2>
+            <p class="section-desc">
+              The exact cloud primitives, fabrication software, and workshop hardware that power ForgeCraft Studio workflows.
+            </p>
+          </div>
+        </div>
+
+        <div class="stack-grid">
+          <div class="stack-card" data-partner="cloudflare">
+            <span class="stack-tag">Edge Infra</span>
+            <h3>Cloudflare Workers &amp; Pages</h3>
+            <p>Global edge compute and static hosting powering ForgeKit Edge API with generous free tiers and zero cold-start bloat.</p>
+            <a class="stack-link" href="https://workers.cloudflare.com/" target="_blank" rel="noopener noreferrer sponsored">Explore Cloudflare &rarr;</a>
+          </div>
+
+          <div class="stack-card" data-partner="lightburn">
+            <span class="stack-tag">Laser CAM</span>
+            <h3>LightBurn</h3>
+            <p>Industry-standard layout, kerf tuning, and laser control software. Import KerfCraft Studio SVG sheets directly into cuts.</p>
+            <a class="stack-link" href="https://lightburnsoftware.com/" target="_blank" rel="noopener noreferrer sponsored">Explore LightBurn &rarr;</a>
+          </div>
+
+          <div class="stack-card" data-partner="xtool">
+            <span class="stack-tag">Hardware</span>
+            <h3>xTool Laser Cutters</h3>
+            <p>Desktop diode, CO2, and fiber laser systems ideal for batch plywood, acrylic, and custom small-shop fabrication runs.</p>
+            <a class="stack-link" href="https://www.xtool.com/" target="_blank" rel="noopener noreferrer sponsored">Explore xTool &rarr;</a>
+          </div>
+
+          <div class="stack-card" data-partner="thermal-80mm">
+            <span class="stack-tag">Fulfillment</span>
+            <h3>Thermal 80mm Printers</h3>
+            <p>Ink-free 80mm receipt and 4&times;6 thermal label printers for rapid workshop part tagging, FBA barcodes, and packing slips.</p>
+            <a class="stack-link" href="https://www.google.com/search?q=thermal+80mm+usb+label+printer" target="_blank" rel="noopener noreferrer">Compare 80mm Printers &rarr;</a>
+          </div>
+
+          <div class="stack-card" data-partner="gumroad">
+            <span class="stack-tag">Commerce</span>
+            <h3>Gumroad</h3>
+            <p>Zero-monthly-fee digital storefront, global VAT Merchant of Record, and instant License Key API for Pro unlocks.</p>
+            <a class="stack-link" href="https://gumroad.com/" target="_blank" rel="noopener noreferrer sponsored">Explore Gumroad &rarr;</a>
+          </div>
+        </div>
+
+        <p class="disclosure-note">
+          Transparency note: Listed items are independent recommended tools we use and integrate with. Some links may become partner or affiliate links in the future at zero extra cost to you.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>ForgeCraft Studio</strong> &middot; Built by <a href="https://github.com/taytruongcnx" target="_blank" rel="noopener noreferrer">@taytruongcnx</a> &middot; Local-First &amp; Edge-Native
+      </div>
+      <div class="footer-links">
+        <a href="https://taytruong.gumroad.com/" target="_blank" rel="noopener noreferrer">Gumroad</a>
+        <a href="https://github.com/taytruongcnx" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://kit.forgecraft-api.workers.dev/openapi.json" target="_blank" rel="noopener noreferrer">OpenAPI</a>
+        <a href="./sitemap.xml">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

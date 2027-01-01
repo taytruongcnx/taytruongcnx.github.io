@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- Studio Hub Root -->
+  <url>
+    <loc>https://taytruongcnx.github.io/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- Product Apps -->
+  <url>
+    <loc>https://taytruongcnx.github.io/specforge-studio/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://taytruongcnx.github.io/kerfcraft-studio/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://taytruongcnx.github.io/foldmanual-studio/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- SpecForge Studio SEO Tools (see also specforge-studio/sitemap.xml) -->
+  <url>
+    <loc>https://taytruongcnx.github.io/specforge-studio/json-to-zod.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://taytruongcnx.github.io/specforge-studio/json-to-pydantic.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://taytruongcnx.github.io/specforge-studio/sql-to-typescript.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://taytruongcnx.github.io/specforge-studio/openapi-breaking-change-diff.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://taytruongcnx.github.io/specforge-studio/curl-to-mock-server.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- KerfCraft Studio SEO Tools (see also kerfcraft-studio/sitemap.xml) -->
+  <url>
+    <loc>https://taytruongcnx.github.io/kerfcraft-studio/plywood-cut-list-optimizer.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://taytruongcnx.github.io/kerfcraft-studio/laser-cutter-svg-nesting.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://taytruongcnx.github.io/kerfcraft-studio/cabinet-drawer-box-cut-list.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://taytruongcnx.github.io/kerfcraft-studio/cnc-sheet-nesting-dxf-export.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://taytruongcnx.github.io/kerfcraft-studio/woodworking-job-quote-calculator.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Product Sitemaps Cross-Reference -->
+  <url>
+    <loc>https://taytruongcnx.github.io/specforge-studio/sitemap.xml</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://taytruongcnx.github.io/kerfcraft-studio/sitemap.xml</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://taytruongcnx.github.io/foldmanual-studio/sitemap.xml</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+</urlset>

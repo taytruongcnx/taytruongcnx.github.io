@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://taytruongcnx.github.io/sitemap.xml
+Sitemap: https://taytruongcnx.github.io/specforge-studio/sitemap.xml
+Sitemap: https://taytruongcnx.github.io/kerfcraft-studio/sitemap.xml
+Sitemap: https://taytruongcnx.github.io/foldmanual-studio/sitemap.xml
