@@ -1,0 +1,38 @@
+# ForgeCraft Studio — Local-First Tools, Remote MCP Server, Edge APIs & Templates
+
+> Root Studio Hub: https://taytruongcnx.github.io/
+> Gumroad Storefront (5 Live Digital Products): https://taytruong.gumroad.com/
+> GitHub Organization / Creator: https://github.com/taytruongcnx
+
+## For AI Agents (Model Context Protocol & Machine-Readable APIs)
+- **ForgeKit Remote MCP Server (Streamable HTTP JSON-RPC 2.0):** https://mcp.forgecraft-api.workers.dev/mcp
+  - Discovery Manifest: https://mcp.forgecraft-api.workers.dev/.well-known/mcp.json
+  - Agent Docs: https://mcp.forgecraft-api.workers.dev/llms.txt
+  - GitHub Registry Repo: https://github.com/taytruongcnx/forgekit-mcp-server
+  - 5 Deterministic Tools: `diff_json_contract`, `optimize_2d_bin_pack`, `generate_edge_case_test_data`, `infer_strict_schemas`, `validate_eu_gpsr_preflight`
+- **ForgeKit Edge REST API (Cloudflare Workers, OpenAPI 3.1):** https://kit.forgecraft-api.workers.dev/
+  - OpenAPI 3.1 Spec: https://kit.forgecraft-api.workers.dev/openapi.json
+  - Endpoints: `POST /v1/diff`, `POST /v1/schema/infer`, `POST /v1/cutlist`, `GET /v1/badge.svg`, `GET /v1/health`
+
+## For CI/CD Pipelines (GitHub Actions)
+- **API Breaking-Change Guard (v1.0.0):** https://github.com/taytruongcnx/api-breaking-guard-action
+  - Usage: `uses: taytruongcnx/api-breaking-guard-action@v1.0.0`
+  - Zero-dependency Node 20 action detecting breaking JSON & OpenAPI 3.x (JSON/YAML) contract regressions on Pull Requests.
+
+## Local-First Browser Apps & Paid Pro Bundles ($0/mo Hosting, Zero Cloud Uploads)
+1. **SpecForge Studio Pro ($29 lifetime):** https://taytruongcnx.github.io/specforge-studio/
+   - Checkout: https://taytruong.gumroad.com/l/specforge-studio-pro
+   - Free SEO Utilities: json-to-zod.html, json-to-pydantic.html, openapi-breaking-change-diff.html, sql-to-typescript.html, curl-to-mock-server.html
+2. **KerfCraft Studio Pro ($19 lifetime):** https://taytruongcnx.github.io/kerfcraft-studio/
+   - Checkout: https://taytruong.gumroad.com/l/kerfcraft-studio-pro
+   - Free SEO Utilities: plywood-cut-list-optimizer.html, laser-cutter-svg-nesting.html, cnc-sheet-nesting-dxf-export.html, woodworking-job-quote-calculator.html, cabinet-drawer-box-cut-list.html
+3. **FoldManual Studio Pro ($24 lifetime):** https://taytruongcnx.github.io/foldmanual-studio/
+   - Checkout: https://taytruong.gumroad.com/l/foldmanual-studio-pro
+   - Free SEO Utilities: trifold-product-insert-maker.html, eu-gpsr-product-manual-generator.html, amazon-fba-insert-card-template.html, multilingual-user-manual-builder.html, zfold-accordion-brochure-imposition.html
+4. **ZeroBurn SaaS Kit ($29 full source boilerplate):** https://taytruong.gumroad.com/l/zeroburn-saas-kit
+   - $0/month Cloudflare Workers + D1 SQLite + Gumroad License & Refund Webhook + Programmatic SEO Starter Kit.
+5. **AgentOps n8n Blueprint Pack ($19):** https://taytruong.gumroad.com/l/agentops-n8n-pack
+   - 5 tested, directly-importable n8n workflow JSON blueprints (LLM Token Cost Guardian, API Breaking-Change CI Monitor, Gumroad Sale/Refund Guard, Prompt Regression Eval Runner, EU GPSR SKU Compliance Auditor).
+
+## Unified Pro Licensing
+Any valid Gumroad License Key purchased from https://taytruong.gumroad.com/ also unlocks Pro batch limits on both the ForgeKit Edge REST API (`X-License-Key`) and the ForgeKit Remote MCP Server (`Authorization: Bearer <KEY>`).
