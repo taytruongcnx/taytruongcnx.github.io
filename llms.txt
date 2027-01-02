@@ -1,22 +1,29 @@
 # ForgeCraft Studio — Local-First Tools, Remote MCP Server, Edge APIs & Templates
 
 > Root Studio Hub: https://taytruongcnx.github.io/
-> Gumroad Storefront (5 Live Digital Products): https://taytruong.gumroad.com/
+> Gumroad Storefront (6 Live Digital Products + $49 All-Access Bundle): https://taytruong.gumroad.com/
+> All-Access Bundle ($120 value -> $49, Save 59%): https://taytruong.gumroad.com/l/forgecraft-all-access
 > GitHub Organization / Creator: https://github.com/taytruongcnx
 
 ## For AI Agents (Model Context Protocol & Machine-Readable APIs)
-- **ForgeKit Remote MCP Server (Streamable HTTP JSON-RPC 2.0):** https://mcp.forgecraft-api.workers.dev/mcp
-  - Discovery Manifest: https://mcp.forgecraft-api.workers.dev/.well-known/mcp.json
+- **ForgeKit Remote MCP Server (Streamable HTTP JSON-RPC 2.0, v1.3.1):** https://mcp.forgecraft-api.workers.dev/mcp
+  - Official MCP Registry: https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.taytruongcnx/forgekit-mcp-server
+  - PulseMCP Directory: https://www.pulsemcp.com/servers/forgekit
+  - Server Card: https://mcp.forgecraft-api.workers.dev/.well-known/mcp/server-card.json
   - Agent Docs: https://mcp.forgecraft-api.workers.dev/llms.txt
   - GitHub Registry Repo: https://github.com/taytruongcnx/forgekit-mcp-server
   - 5 Deterministic Tools: `diff_json_contract`, `optimize_2d_bin_pack`, `generate_edge_case_test_data`, `infer_strict_schemas`, `validate_eu_gpsr_preflight`
-- **ForgeKit Edge REST API (Cloudflare Workers, OpenAPI 3.1):** https://kit.forgecraft-api.workers.dev/
+- **ForgeKit Edge REST API (Cloudflare Workers, OpenAPI 3.1 + RapidAPI Hub):** https://kit.forgecraft-api.workers.dev/
+  - RapidAPI Hub: https://rapidapi.com/TayTruong/api/forgekit-edge-api
   - OpenAPI 3.1 Spec: https://kit.forgecraft-api.workers.dev/openapi.json
   - Endpoints: `POST /v1/diff`, `POST /v1/schema/infer`, `POST /v1/cutlist`, `GET /v1/badge.svg`, `GET /v1/health`
+- **QR & Barcode Vector Edge API (Cloudflare Workers, OpenAPI 3.1):** https://qr.forgecraft-api.workers.dev/
+  - OpenAPI 3.1 Spec: https://qr.forgecraft-api.workers.dev/openapi.json
+  - Watermark-free SVG endpoints: `GET /v1/qr.svg`, `POST /v1/qr` (URL/Wi-Fi/vCard/European SEPA EPC-QR), `GET /v1/barcode/code128.svg`, `GET /v1/barcode/ean13.svg`, `GET /v1/label.svg` (4x2" 100x50mm composite warehouse label)
 
 ## For CI/CD Pipelines (GitHub Actions)
-- **API Breaking-Change Guard (v1.0.0):** https://github.com/taytruongcnx/api-breaking-guard-action
-  - Usage: `uses: taytruongcnx/api-breaking-guard-action@v1.0.0`
+- **API Breaking-Change Guard (v1.0.1 — GitHub Marketplace):** https://github.com/marketplace/actions/api-breaking-change-guard
+  - Usage: `uses: taytruongcnx/api-breaking-guard-action@v1.0.1`
   - Zero-dependency Node 20 action detecting breaking JSON & OpenAPI 3.x (JSON/YAML) contract regressions on Pull Requests.
 
 ## Local-First Browser Apps & Paid Pro Bundles ($0/mo Hosting, Zero Cloud Uploads)
