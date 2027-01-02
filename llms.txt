@@ -20,6 +20,9 @@
 - **QR & Barcode Vector Edge API (Cloudflare Workers, OpenAPI 3.1):** https://qr.forgecraft-api.workers.dev/
   - OpenAPI 3.1 Spec: https://qr.forgecraft-api.workers.dev/openapi.json
   - Watermark-free SVG endpoints: `GET /v1/qr.svg`, `POST /v1/qr` (URL/Wi-Fi/vCard/European SEPA EPC-QR), `GET /v1/barcode/code128.svg`, `GET /v1/barcode/ean13.svg`, `GET /v1/label.svg` (4x2" 100x50mm composite warehouse label)
+- **Web-to-Markdown, Metadata & RAG Chunker Edge API (Cloudflare Workers, OpenAPI 3.1):** https://meta.forgecraft-api.workers.dev/
+  - OpenAPI 3.1 Spec: https://meta.forgecraft-api.workers.dev/openapi.json
+  - Endpoints: `GET/POST /v1/markdown`, `GET/POST /v1/metadata` (SEO/OG/Twitter/JSON-LD), `POST /v1/chunk` (heading-aware RAG chunker), `POST /v1/links` (internal/external/emails/social) with strict SSRF protection
 
 ## For CI/CD Pipelines (GitHub Actions)
 - **API Breaking-Change Guard (v1.0.1 — GitHub Marketplace):** https://github.com/marketplace/actions/api-breaking-change-guard
